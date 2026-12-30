@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated files
+*.csv
+*.log
+*.tmp
+
+# Network captures
+*.pcap
+*.pcapng
+
+# Parking database
+parking_data.json
+.parking_*.tmp
+
+# Environment variables
+.env
