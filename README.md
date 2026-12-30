@@ -4,6 +4,7 @@
 
 **آزمایشگاه مهندسی نرم‌افزار · شش پروژه با پایتون**
 
+[![Software Engineering Lab CI](https://github.com/mohammad84sa/Software-Engineering-Lab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/mohammad84sa/Software-Engineering-Lab/actions/workflows/tests.yml)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-346C9C?style=flat-square&logo=python&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Desktop-Tkinter-6D42B9?style=flat-square)
 ![Scapy](https://img.shields.io/badge/Network-Scapy-116F73?style=flat-square)
